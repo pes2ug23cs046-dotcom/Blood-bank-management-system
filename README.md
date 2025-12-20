@@ -26,8 +26,12 @@ SQL scripts for role creation and permission management
 Correlated queries
 Nested queries
 Triggers (prevent frequent donation, auto-update logs)
-Stored procedures for blood compatibility & donor eligibility  
+Stored procedures for blood compatibility & donor eligibility    
+
 ER model
-<img width="431" height="211" alt="image" src="https://github.com/user-attachments/assets/a5174dd2-67af-48ec-b3f7-a5eec36b64bb" />  
+<img width="837" height="431" alt="image" src="https://github.com/user-attachments/assets/1f7c639f-fb09-426c-85b2-569bbf9af86e" />  
+
+
 Relatinal mapping
-<img width="451" height="379" alt="image" src="https://github.com/user-attachments/assets/85eba84f-9ce8-48cd-8cef-ed320e00b4ee" />
+<img width="838" height="737" alt="image" src="https://github.com/user-attachments/assets/33c0ed1f-e50a-4d5b-8bb3-265b9c5a8349" />
+
